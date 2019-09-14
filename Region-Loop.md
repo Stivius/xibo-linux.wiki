@@ -1,0 +1,1 @@
+When the region with 1 video ends it should show the last frame (if it's not looped). If the loop flag is set on the region and other regions are still playing, then the whole video control should be removed, and the region starts over again
