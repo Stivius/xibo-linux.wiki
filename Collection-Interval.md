@@ -1,0 +1,1 @@
+The default interval is 15 minutes (if it wasn't found in the config file)
